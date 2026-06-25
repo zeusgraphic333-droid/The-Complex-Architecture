@@ -1,0 +1,132 @@
+[
+  {
+    "id": "the-pearl-radiance-cream",
+    "title": "The Pearl Radiance Cream",
+    "description": "Engineered through high-pressure cellular extraction, this matrix delivers profound epidermal nourishment.",
+    "price": "$ 240.00",
+    "mainImage": "/assets/The Pearl Radiance Cream-1.jpg",
+    "subImages": [
+      "/assets/The Pearl Radiance Cream-2.jpg",
+      "/assets/The Pearl Radiance Cream-3.jpg",
+      "/assets/The Pearl Radiance Cream-4.jpg",
+      "/assets/The Pearl Radiance Cream-5.jpg"
+    ]
+  },
+  {
+    "id": "the-velvet-rose-elixir",
+    "title": "The Velvet Rose Elixir",
+    "description": "Synthesized with algorithmic precision to isolate and stabilize active botanical compounds for maximal absorption.",
+    "price": "$ 185.00",
+    "mainImage": "/assets/The Velvet Rose Elixir-1.jpg",
+    "subImages": [
+      "/assets/The Velvet Rose Elixir-2.jpg",
+      "/assets/The Velvet Rose Elixir-3.jpg",
+      "/assets/The Velvet Rose Elixir-4.jpg",
+      "/assets/The Velvet Rose Elixir-5.jpg"
+    ]
+  },
+  {
+    "id": "the-midnight-silk-hair-essence",
+    "title": "The Midnight Silk Hair Essence",
+    "description": "A structural lipid complex developed via biomimetic engineering to restore follicle integrity and tensile strength.",
+    "price": "$ 160.00",
+    "mainImage": "/assets/The Midnight Silk Hair Essence-1.jpg",
+    "subImages": [
+      "/assets/The Midnight Silk Hair Essence-2.jpg",
+      "/assets/The Midnight Silk Hair Essence-3.jpg",
+      "/assets/The Midnight Silk Hair Essence-4.jpg",
+      "/assets/The Midnight Silk Hair Essence-5.jpg"
+    ]
+  },
+  {
+    "id": "the-amethyst-sculpting-stone",
+    "title": "The Amethyst Sculpting Stone",
+    "description": "Geometrically precision-cut mineral lattice structure designed for lymphatic optimization and micro-circulation enhancement.",
+    "price": "$ 120.00",
+    "mainImage": "/assets/The Amethyst Sculpting Stone-1.jpg",
+    "subImages": [
+      "/assets/The Amethyst Sculpting Stone-2.jpg",
+      "/assets/The Amethyst Sculpting Stone-3.jpg",
+      "/assets/The Amethyst Sculpting Stone-4.jpg",
+      "/assets/The Amethyst Sculpting Stone-5.jpg"
+    ]
+  },
+  {
+    "id": "the-rose-gold-velvet-balm",
+    "title": "The Rose-Gold Velvet Balm",
+    "description": "A high-density emollient matrix structured to initiate barrier repair mechanisms at a fundamental cellular level.",
+    "price": "$ 145.00",
+    "mainImage": "/assets/The Rose-Gold Velvet Balm-1.jpg",
+    "subImages": [
+      "/assets/The Rose-Gold Velvet Balm-2.jpg",
+      "/assets/The Rose-Gold Velvet Balm-3.jpg",
+      "/assets/The Rose-Gold Velvet Balm-4.jpg",
+      "/assets/The Rose-Gold Velvet Balm-5.jpg"
+    ]
+  },
+  {
+    "id": "the-black-orchid-bath-nectar",
+    "title": "The Black Orchid Bath Nectar",
+    "description": "Formulated via low-temperature enzymatic processing to preserve the delicate molecular signature of rare orchid cultivars.",
+    "price": "$ 210.00",
+    "mainImage": "/assets/The Black Orchid Bath Nectar-1.jpg",
+    "subImages": [
+      "/assets/The Black Orchid Bath Nectar-2.jpg",
+      "/assets/The Black Orchid Bath Nectar-3.jpg",
+      "/assets/The Black Orchid Bath Nectar-4.jpg",
+      "/assets/The Black Orchid Bath Nectar-5.jpg"
+    ]
+  },
+  {
+    "id": "the-nocturnal-pearl-eye-contour",
+    "title": "The Nocturnal Pearl Eye Contour",
+    "description": "An advanced peptide delivery system calibrated for the specific osmotic gradient of the delicate periocular epidermis.",
+    "price": "$ 265.00",
+    "mainImage": "/assets/The Nocturnal Pearl Eye Contour-1.jpg",
+    "subImages": [
+      "/assets/The Nocturnal Pearl Eye Contour-2.jpg",
+      "/assets/The Nocturnal Pearl Eye Contour-3.jpg",
+      "/assets/The Nocturnal Pearl Eye Contour-4.jpg",
+      "/assets/The Nocturnal Pearl Eye Contour-5.jpg"
+    ]
+  },
+  {
+    "id": "the-botanical-silk-exfoliant",
+    "title": "The Botanical Silk Exfoliant",
+    "description": "Micro-encapsulated enzymatic catalysts that perform highly specific keratolytic activity without disrupting the basal layer.",
+    "price": "$ 135.00",
+    "mainImage": "/assets/The Botanical Silk Exfoliant-1.jpg",
+    "subImages": [
+      "/assets/The Botanical Silk Exfoliant-2.jpg",
+      "/assets/The Botanical Silk Exfoliant-3.jpg",
+      "/assets/The Botanical Silk Exfoliant-4.jpg",
+      "/assets/The Botanical Silk Exfoliant-5.jpg"
+    ]
+  },
+  {
+    "id": "the-emerald-cellular-mask",
+    "title": "The Emerald Cellular Mask",
+    "description": "A chlorophyllin-copper complex suspended in a breathable hydrogel lattice, designed for profound dermal detoxification.",
+    "price": "$ 290.00",
+    "mainImage": "/assets/The Emerald Cellular Mask-1.jpg",
+    "subImages": [
+      "/assets/The Emerald Cellular Mask-2.jpg",
+      "/assets/The Emerald Cellular Mask-3.jpg",
+      "/assets/The Emerald Cellular Mask-4.jpg",
+      "/assets/The Emerald Cellular Mask-5.jpg"
+    ]
+  },
+  {
+    "id": "the-cashmere-silk-hand-balm",
+    "title": "The Cashmere Silk Hand Balm",
+    "description": "An architected lipid bilayer cream that mimics the skin's endogenous protective mantle, ensuring sustained hydration.",
+    "price": "$ 115.00",
+    "mainImage": "/assets/The Cashmere Silk Hand Balm-1.jpg",
+    "subImages": [
+      "/assets/The Cashmere Silk Hand Balm-2.jpg",
+      "/assets/The Cashmere Silk Hand Balm-3.jpg",
+      "/assets/The Cashmere Silk Hand Balm-4.jpg",
+      "/assets/The Cashmere Silk Hand Balm-5.jpg"
+    ]
+  }
+]
